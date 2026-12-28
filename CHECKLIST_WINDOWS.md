@@ -1,0 +1,15 @@
+# Uji V2.3 RC1 — Windows
+- [ ] Ekstrak ZIP di folder baru. Jangan timpa V2.2.
+- [ ] test.bat: tes otomatis sukses. run.bat: Dashboard terbuka.
+- [ ] Mirroring USB, screenshot, start/stop per-perangkat, preset lama.
+- [ ] File Transfer normal, fullscreen, jendela kecil (panel bertumpuk); Dark dan Light.
+- [ ] Ctrl+C/V PC→HP dan HP→PC. Ctrl+C/V di address bar tetap teks. Klik kanan dan Ctrl+Shift+N membuat folder di pane yang aktif. F5 refresh.
+- [ ] Copy file contoh 2–5 MB, transfer queue window muncul, dapat disembunyikan dan dibuka kembali. Detail menampilkan nama sumber/tujuan. Copy konflik tidak menimpa otomatis.
+- [ ] Dengan data dummy: Ctrl+X/V file PC→HP dan HP→PC, sumber hilang hanya jika hasil benar lengkap. Coba folder demo dengan file dan subfolder kosong. Verifikasi isi kedua sisi. Move file dalam satu HP lewat Cut kemudian navigasi folder tujuan pada pane yang sama.
+- [ ] Dengan data dummy: nama bentrok Move harus berhenti; sumber tetap ada. Cabut kabel saat copy sebelum verifikasi; sumber Move harus tetap ada. Jika Android tidak mendukung hash, sumber tidak dihapus.
+- [ ] Delete file dummy: pilih Tidak → tidak berubah. Pilih Ya → file yang tepat hilang. Jangan tes dengan folder produksi/Windows sistem.
+- [ ] Dua HP: HP→HP Copy dan Move dummy, periksa serial tujuan. Uji transfer saat mirroring.
+- [ ] APK yang dipercaya dan kecil: status Berhasil, durasi, detail. APK yang diketahui tidak cocok: Gagal dan detail error. Jangan uninstall aplikasi lama otomatis. APK besar: lebih dari 3 menit tidak langsung dianggap timeout.
+- [ ] Wi-Fi ADB Android 11+: IP:port pairing, kode, IP:port koneksi; perangkat online. Tes kode salah dan port salah. Jika tidak auto-discover, Connect dari layar utama Wireless debugging. Uji USB→Wi-Fi bila digunakan.
+- [ ] Coba dua perangkat online dan pilih di dashboard.
+- [ ] Build.bat → jalankan EXE dari folder berbeda; bin/scrcpy/adb tidak perlu dipilih manual.

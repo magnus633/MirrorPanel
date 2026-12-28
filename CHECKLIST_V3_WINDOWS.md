@@ -1,0 +1,27 @@
+# Checklist Windows — V3.2 Preview (file dummy)
+- [ ] Extract folder baru; buka run.bat; jika gagal, lihat error console.
+- [ ] PySide6 terpasang; run test.bat. GUI smoke test harus tidak skip jika PySide6 tersedia.
+- [ ] Ukuran normal & sempit: Device list, File Explorer, App Manager, Settings, Dark/Light.
+- [ ] F6/Quick menu buka floating wheel 6 sektor (tanpa kotak); drag hub tengah, klik hub untuk pin/unpin; app utama tetap bisa digunakan saat wheel terbuka.
+- [ ] F6/Esc/klik kanan menutup; 1–6 menjalankan aksi; panah/Enter juga berfungsi; pin mempertahankan wheel setelah aksi; posisi dan pin kembali setelah restart.
+- [ ] Ctrl+Alt+Space ketika scrcpy fokus; jika gagal/konflik, cek log dan gunakan F6. Nonaktifkan hotkey global dari Settings dan verifikasi unregister.
+- [ ] Dua panel bisa diaktifkan/disembunyikan; resize splitter; path, search, navigasi folder, klik kanan dan shortcut fokus daftar file. Kolom path masih dapat copy/paste teks.
+- [ ] Queue dock tampil saat transfer, bisa disembunyikan/dibuka dari bubble, posisi tersimpan.
+- [ ] USB HP terotorisasi muncul; Mirror dan Stop.
+- [ ] Wireless Debugging Android 11+: HP baru terdeteksi via mDNS; code pairing muncul hanya di HP. Pair via iklan yang benar atau manual. Tidak ada kabel.
+- [ ] Pair QR: buka Devices → Pair QR; scan hanya dari scan QR bawaan Wireless Debugging. Periksa status QR ditemukan, pairing berhasil, perangkat online, lalu pilih Mirror/Files.
+- [ ] Tutup QR sebelum scan; pastikan tidak ada pairing. Saat QR habis waktu, QR baru harus unik. Uji Pair Code cadangan. Jika paired tetapi belum online, Connect manual dengan port koneksi aktual (bukan pairing).
+- [ ] Itel RS4: Wireless Debugging ON, PC dan HP satu jaringan tepercaya. Jika pindah dari V3.0, klik Connect sekali bila belum online; pairing hanya jika diperlukan.
+- [ ] Perangkat telah dipercaya: matikan/nyalakan debugging, cek perubahan port dan auto reconnect tanpa input manual. Status error 10061 harus retry tanpa popup; tidak boleh melaporkan Online sebelum adb devices berstatus device. Cek Connect dari baris discovery kembali memilih port terbaru.
+- [ ] Auto toggle off tidak mengirim retry tambahan; Disconnect manual menjeda retry MirrorPanel, Connect melanjutkan. ADB sendiri mungkin masih auto-connect.
+- [ ] Putuskan WiFi saat dual pane HP aktif, panel offline tidak bisa operasi; sambungkan lagi dan cek refresh folder (atau pilih serial transport baru). Jangan auto-memindahkan antrean transfer ke HP lain.
+- [ ] PC→HP dan HP→PC Copy dummy via WiFi, cek isi file; uji folder/spasi/Unicode; bukan data penting.
+- [ ] HP→HP Copy dummy, pastikan tujuan tepat.
+- [ ] Queue pause antartugas, cancel job antre/aktif, retry tanpa overwrite; cek hasil parsial.
+- [ ] Balanced: mirror dan Copy bersamaan; Transfer Priority: mirror HP yang terkait berhenti, queue selesai, mirror kembali; perangkat lain tidak ikut berhenti; recording tidak dihentikan otomatis.
+- [ ] Konflik nama berhenti tanpa overwrite; Move file/folder dummy hash cocok dan source hilang hanya setelah verifikasi; uji koneksi putus dan source tetap ada sebelum tahap hapus.
+- [ ] Rename, New folder, Delete permanen pada dummy; konfirmasi default No. Jangan gunakan data penting.
+- [ ] App Manager: Refresh, Launch, Install APK dummy yang terpercaya, Export; screenshot dan recording.
+- [ ] Close dengan queue aktif ditolak, close normal menyimpan setting.
+- [ ] Tutup V3, run_legacy.bat masih menjalankan RC1.
+- [ ] Setelah semua lulus: build.bat, jalankan EXE dari folder dist lengkap, ulangi checklist.

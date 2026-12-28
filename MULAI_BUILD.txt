@@ -1,0 +1,17 @@
+MIRRORPANEL V3.2 — CLEAN SOURCE + ONE-FILE EXE BUILDER
+=====================================================
+1. Ekstrak seluruh ZIP ke folder BARU. Jangan timpa folder VS Code lama.
+2. Untuk mencoba source, klik run.bat (Python 3.11 x64 + PySide6).
+3. Selesaikan transfer, tutup aplikasi, lalu klik BUILD_EXE.bat untuk build.
+4. Tunggu BUILD SUCCESS. Buka folder Release terbaru.
+5. Hasil: Release\MirrorPanel_3.2.0_<waktu>\MirrorPanel.exe.
+   Cukup pindahkan satu file EXE. Tidak perlu folder _internal atau Python
+   pada komputer yang menjalankan hasil build.
+
+Perbaikan path bin dan single-file runtime cache SUDAH terpasang.
+Tidak perlu patch tambahan. Engine dan pengaturan EXE dibuat otomatis
+di %LOCALAPPDATA%\MirrorPanel (engines dan settings).
+Untuk pengembangan, gunakan folder source bersih ini.
+Jangan menjalankan V3 dan UI RC1 bersamaan. Launcher legacy opsional.
+ZIP ini tidak berisi EXE MirrorPanel yang sudah dikompilasi.
+Jika build gagal, kirim log terbaru dalam build_logs.
