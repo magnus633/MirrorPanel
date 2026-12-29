@@ -29,7 +29,7 @@ MirrorPanel started as a personal project to make Android screen mirroring and d
 This project would not exist without:
 
 - **scrcpy by Genymobile** – The powerful open-source engine behind Android screen mirroring and control.  
-  https://github.com
+  https://github.com](https://github.com/genymobile/scrcpy
 
 - **Android Debug Bridge (ADB)** – The foundation for Android device communication and file management.
 
